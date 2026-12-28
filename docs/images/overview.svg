@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">USB observation and Bluetooth input loop</title>
+  <desc id="desc">An iPhone sends screen evidence over USB to a Windows host. Windows sends a serial request to the ESP32 board. The board sends Bluetooth Low Energy keyboard or mouse input to the iPhone.</desc>
+  <defs>
+    <radialGradient id="field" cx="54%" cy="56%" r="66%">
+      <stop stop-color="#16344b"/>
+      <stop offset="1" stop-color="#0b1628"/>
+    </radialGradient>
+    <linearGradient id="metal" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#7d9ebc"/>
+      <stop offset=".26" stop-color="#476987"/>
+      <stop offset="1" stop-color="#1d334d"/>
+    </linearGradient>
+    <linearGradient id="display" x2=".9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#214e65"/>
+      <stop offset="1" stop-color="#102237"/>
+    </linearGradient>
+    <linearGradient id="board" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#316b75"/>
+      <stop offset="1" stop-color="#153942"/>
+    </linearGradient>
+    <linearGradient id="shield" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a5c8da"/>
+      <stop offset=".55" stop-color="#60849f"/>
+      <stop offset="1" stop-color="#40607b"/>
+    </linearGradient>
+    <radialGradient id="phone-screen" cx="33%" cy="25%" r="89%">
+      <stop stop-color="#28647b"/>
+      <stop offset="1" stop-color="#122942"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="378" rx="28" fill="#0b1628" stroke="#28455f" stroke-width="2"/>
+  <rect x="3" y="3" width="1194" height="374" rx="26" fill="url(#field)"/>
+  <path d="M50 320H1150" stroke="#527d9a" opacity=".24"/>
+  <ellipse cx="226" cy="319" rx="175" ry="14" fill="#070f1c" opacity=".53"/>
+  <ellipse cx="663" cy="266" rx="125" ry="12" fill="#070f1c" opacity=".42"/>
+  <ellipse cx="1052" cy="320" rx="101" ry="12" fill="#070f1c" opacity=".52"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M980 101h-35q-17 0-17-17V68q0-16-16-16H376q-22 0-22 22v2" stroke="#47c5b8" stroke-width="12" opacity=".17"/>
+    <path d="M980 101h-35q-17 0-17-17V68q0-16-16-16H376q-22 0-22 22v2" stroke="#7df4e2" stroke-width="4"/>
+    <path d="M389 202H515" stroke="#6a94d6" stroke-width="12" opacity=".2"/>
+    <path d="M389 202H516" stroke="#a4cbff" stroke-width="4"/>
+    <path d="M785 202H953" stroke="#b58048" stroke-width="12" opacity=".18"/>
+    <path d="M785 202H954" stroke="#ffcd91" stroke-width="4" stroke-dasharray="5 9"/>
+  </g>
+  <path d="m346 74 8 14 8-14z" fill="#a1ffe9"/>
+  <path d="m513 194 14 8-14 8z" fill="#b1d4ff"/>
+  <path d="m951 194 14 8-14 8z" fill="#ffcd91"/>
+
+  <rect x="61" y="91" width="333" height="197" rx="19" fill="url(#metal)" stroke="#87acca" stroke-width="2"/>
+  <rect x="67" y="96" width="321" height="181" rx="15" fill="#0a1422"/>
+  <rect x="76" y="104" width="303" height="164" rx="8" fill="url(#display)" stroke="#537a96" stroke-width="1.5"/>
+  <path d="M197 288h61l7 24h-75z" fill="url(#metal)" stroke="#6889a2" stroke-width="1.4"/>
+  <rect x="167" y="311" width="121" height="8" rx="4" fill="#7291aa"/>
+  <path d="M92 275h257" stroke="#688ba7" opacity=".55"/>
+  <path d="M354 278h16" stroke="#a2ceea" stroke-width="2" opacity=".7" stroke-linecap="round"/>
+  <rect x="90" y="116" width="275" height="141" rx="10" fill="#132c42" stroke="#5f8ba9"/>
+  <path d="M90 138H365" stroke="#4a6f8b" stroke-width="1.2"/>
+  <path d="M103 121h6v6h-6zm8 0h6v6h-6zm-8 8h6v6h-6zm8 0h6v6h-6z" fill="#9af5e9"/>
+  <path d="M129 128h57m124 0h13m9 0h15" stroke="#7b9bb7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="104" y="148" width="104" height="98" rx="7" fill="#0c2134" stroke="#406680"/>
+  <rect x="223" y="148" width="128" height="43" rx="7" fill="#1d3c53" stroke="#3e6682"/>
+  <rect x="223" y="199" width="128" height="47" rx="7" fill="#1d3c53" stroke="#3e6682"/>
+  <rect x="132" y="151" width="47" height="92" rx="8" fill="#12293c" stroke="#7db1c2" stroke-width="1.4"/>
+  <rect x="136" y="155" width="39" height="84" rx="6" fill="url(#phone-screen)"/>
+  <rect x="142" y="167" width="27" height="24" rx="3" fill="#2c6584"/>
+  <path d="M145 184q5-7 10-2t11-6" fill="none" stroke="#8af2e3" stroke-width="1.5"/>
+  <g fill="#86c4d8">
+    <rect x="142" y="198" width="11" height="11" rx="2"/>
+    <rect x="158" y="198" width="11" height="11" rx="2"/>
+    <rect x="142" y="214" width="11" height="11" rx="2"/>
+    <rect x="158" y="214" width="11" height="11" rx="2"/>
+  </g>
+  <path d="M231 161h14m-14 11h31m69 0h11" stroke="#759fbc" stroke-width="3" stroke-linecap="round"/>
+  <path d="m236 231 23-9 13 5 17-12 18 7 14-8 20 3" fill="none" stroke="#78ebdb" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112 156v-3h8m72 0h8v7m0 73v7h-8m-72 0h-8v-7" fill="none" stroke="#83eddc" stroke-width="1.6" stroke-linecap="round"/>
+
+  <path d="M550 153h223a13 13 0 0 1 13 13v77a13 13 0 0 1-13 13H550a13 13 0 0 1-13-13v-77a13 13 0 0 1 13-13Z" fill="#0c2533" stroke="#3b6275" stroke-width="2"/>
+  <rect x="537" y="145" width="249" height="103" rx="13" fill="url(#board)" stroke="#79bdc2" stroke-width="2"/>
+  <rect x="550" y="154" width="223" height="85" rx="9" fill="#173745" stroke="#336677"/>
+  <path d="M553 170h22l14 14h13m-34 38h15l14-14h8m51-47v11l13 13m-12 50v-16l13-12m-47-46v14m-11 47v13m77-74v14m-4 47v13" fill="none" stroke="#5b9eac" stroke-width="1.5" opacity=".76"/>
+  <path d="M559 157h194m-194 79h194" stroke="#0c2431" stroke-width="8" stroke-linecap="round"/>
+  <path d="M568 157h188m-188 79h188" stroke="#b0c9cb" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <rect x="525" y="187" width="44" height="30" rx="5" fill="url(#shield)" stroke="#b1cde0" stroke-width="1.4"/>
+  <rect x="529" y="192" width="17" height="20" rx="3" fill="#1c3449" stroke="#6d92aa" stroke-width="1.2"/>
+  <path d="M533 198h8m-8 8h8" stroke="#8fadc0" stroke-width="1.3" stroke-linecap="round"/>
+  <rect x="607" y="174" width="116" height="49" rx="5" fill="#173144" stroke="#83b4c2"/>
+  <rect x="611" y="178" width="78" height="41" rx="3" fill="url(#shield)" stroke="#a6c3d4" stroke-width="1.1"/>
+  <path d="M617 183h66" stroke="#d4e7ef" stroke-width="1" opacity=".57"/>
+  <rect x="694" y="178" width="25" height="41" rx="2" fill="#214e60"/>
+  <path d="M698 213v-30h5v24h5v-24h5v30" fill="none" stroke="#a1d9df" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M615 221h67m-67-45h67" stroke="#bdd4de" stroke-width="1.8" stroke-dasharray="2 4"/>
+  <rect x="581" y="179" width="12" height="12" rx="2" fill="#102632" stroke="#7d9eaf"/>
+  <rect x="582" y="210" width="11" height="11" rx="2" fill="#183242" stroke="#7d9eaf"/>
+  <rect x="735" y="188" width="24" height="21" rx="3" fill="#173240" stroke="#698e9f"/>
+  <path d="M741 193h12m-12 5h12m-12 5h12" stroke="#779fb2" stroke-width="1" stroke-linecap="round"/>
+  <circle cx="771" cy="199" r="4" fill="#88efdb"/>
+  <g fill="#102b39" stroke="#92b9c7" stroke-width="1.2">
+    <circle cx="548" cy="158" r="3.5"/>
+    <circle cx="773" cy="158" r="3.5"/>
+    <circle cx="548" cy="236" r="3.5"/>
+    <circle cx="773" cy="236" r="3.5"/>
+  </g>
+
+  <path d="M871 214q8 8 0 16m8-21q14 13 0 26m9-32q21 19 0 38" fill="none" stroke="#ffce95" opacity=".82" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="866" cy="222" r="2.5" fill="#ffce95"/>
+
+  <rect x="969" y="73" width="168" height="247" rx="30" fill="url(#metal)" stroke="#91b2ca" stroke-width="2"/>
+  <path d="M966 117v22m0 9v21m174-41v29" stroke="#87a9c5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="975" y="79" width="156" height="235" rx="25" fill="#071321"/>
+  <rect x="982" y="86" width="142" height="221" rx="20" fill="url(#phone-screen)" stroke="#557f9a"/>
+  <path d="M1018 86h70v5q0 8-8 8h-54q-8 0-8-8Z" fill="#071321"/>
+  <path d="M1044 92h18" stroke="#587c98" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="1072" cy="92" r="2.1" fill="#436979"/>
+  <rect x="997" y="116" width="112" height="69" rx="12" fill="#2b6281" stroke="#649eb2"/>
+  <path d="M1007 159q17-20 34-6t31 1 27-14" fill="none" stroke="#84eadd" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1008 134h43m-43 38h88" stroke="#9fcfe0" stroke-width="2.5" stroke-linecap="round" opacity=".66"/>
+  <g stroke-width="1.4">
+    <rect x="1005" y="202" width="24" height="24" rx="6" fill="#467ca5" stroke="#85b6d2"/>
+    <rect x="1041" y="202" width="24" height="24" rx="6" fill="#4c9a9d" stroke="#9bdbd1"/>
+    <rect x="1077" y="202" width="24" height="24" rx="6" fill="#45658a" stroke="#87afd3"/>
+    <rect x="1005" y="238" width="24" height="24" rx="6" fill="#3e718f" stroke="#88b9d1"/>
+    <rect x="1041" y="238" width="24" height="24" rx="6" fill="#50839d" stroke="#a1c8db"/>
+    <rect x="1077" y="238" width="24" height="24" rx="6" fill="#2f6177" stroke="#7fb4c8"/>
+  </g>
+  <circle cx="1053" cy="214" r="23" fill="none" stroke="#ffcc90" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="m1058 211 18 11-9 2-4 8z" fill="#ffe0b5" stroke="#563b30" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M1030 295h46" stroke="#c5ddea" stroke-width="3" stroke-linecap="round"/>
+
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif" font-weight="600" text-anchor="middle">
+    <text x="653" y="40" font-size="27" fill="#a4fbea">USB screen evidence</text>
+    <text x="459" y="177" font-size="27" fill="#b6d8ff">Serial</text>
+    <text x="878" y="177" font-size="27" fill="#ffdcaf">BLE input</text>
+    <text x="227" y="351" font-size="28" fill="#e6f3ff">Windows</text>
+    <text x="661" y="294" font-size="28" fill="#e6f3ff">ESP32</text>
+    <text x="1053" y="351" font-size="28" fill="#e6f3ff">iPhone</text>
+  </g>
+</svg>

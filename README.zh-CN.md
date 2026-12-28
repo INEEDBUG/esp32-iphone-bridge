@@ -4,9 +4,7 @@
 
 [English](README.md) · **简体中文**　|　[本机运行](#本机运行) · [真机结果](#当前能力) · [实验记录](docs/PROGRESS.md)
 
-<p align="center">
-  <img src="docs/assets/phonelab-banner.svg" alt="PhoneLab — 本地 iPhone 自动化实验室。观察、执行、验证。" width="100%">
-</p>
+![iPhone 经 USB 向 Windows 提供画面，电脑通过串口控制 ESP32，开发板再通过蓝牙向手机发送输入。](docs/images/overview.svg)
 
 ### 一次真机实验
 

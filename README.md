@@ -4,9 +4,7 @@
 
 **English** · [简体中文](README.zh-CN.md)　|　[Run locally](#run-locally) · [Device results](#what-works-today) · [Experiment log](docs/PROGRESS.md)
 
-<p align="center">
-  <img src="docs/assets/phonelab-banner.svg" alt="PhoneLab — A local iPhone automation lab. Observe, act, verify." width="100%">
-</p>
+![An iPhone sends USB screenshots to Windows. The PC sends a serial request to the ESP32, which sends Bluetooth input to the phone.](docs/images/overview.svg)
 
 ### One real-device run
 
