@@ -1,21 +1,21 @@
+# PhoneLab · Test iPhone interactions from Windows
+
+**See the screen over USB, send a Bluetooth keypress or mouse action through an ESP32, then check what changed on the phone.**
+
+**English** · [简体中文](README.zh-CN.md)　|　[Run locally](#run-locally) · [Device results](#what-works-today) · [Experiment log](docs/PROGRESS.md)
+
 <p align="center">
   <img src="docs/assets/phonelab-banner.svg" alt="PhoneLab — A local iPhone automation lab. Observe, act, verify." width="100%">
 </p>
 
-<p align="center">
-  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a><br>
-  <a href="#how-it-works">Architecture</a> · <a href="#what-works-today">Status</a> · <a href="#run-locally">Quick start</a> · <a href="docs/PROGRESS.md">Progress</a>
-</p>
+### One real-device run
 
-PhoneLab is an experimental Windows lab for observing a real iPhone over USB and testing bounded ESP32 BLE keyboard/mouse input on a synthetic browser page. It connects **screen evidence, a constrained action, and an independently checked result**.
+**Go Home → swipe to page two → open Apple Tips**
 
-The delivery goal is a reusable control terminal: onboard an authorized iPhone, connect its screen over USB or AirPlay, pair an ESP32 over BLE, then operate ordinary interfaces with clear start, stop and recovery behavior. Device selection and calibration should be reusable instead of hard-coded to the lab phone. This general workflow is not delivered yet; WROOM-32E does not provide native USB HID to a directly attached phone.
+On 2026-10-18, an ESP32 performed this sequence on one iPhone 11 running iOS 17.5.1. Fresh USB screenshots confirmed both the Home Screen and the open Tips app. A board acknowledgement alone could never tell us which app opened.
 
-> **Experimental.** Real-device evidence comes from one iPhone 11 on iOS 17.5.1. General phone automation and broad compatibility are still open work.
-
-> **Fresh text samples verified.** The keyboard repair passed a 35-action text/symbol/deletion batch on the lab phone. Bidirectional 768-CSS-pixel scrolling and a 904-second restricted wheel loop also passed. See [Progress](docs/PROGRESS.md).
-
-> **Real app opened — 2026-10-18.** ESP32 input returned the phone to Home, swiped to the second page and opened Apple Tips. Independent USB screenshots verified the result. Reusable ordinary-app control and multi-device onboarding remain in development.
+> [!NOTE]
+> Normal startup opens a local interface with input and USB capture off. Most tests use a dedicated Safari test page. General app control and support for multiple phones are still experimental.
 
 ## How it works
 
@@ -49,6 +49,10 @@ Ordinary startup serves the local interface with the input backend **off**. USB 
 | **Still in progress** | The full click/fault matrix, three-round reconnect acceptance, cross-device support and longer stability runs. |
 
 The [progress log](docs/PROGRESS.md) retains failed and unknown trials alongside successful samples. A firmware `executed` acknowledgement is transport evidence; it does not prove the intended iOS effect. Browser events also do not independently prove their hardware source.
+
+### Where this is going
+
+The goal is to reuse pairing and calibration across authorized phones, observe the screen over USB or AirPlay, and make stopping and recovery predictable. The WROOM-32E sends input over Bluetooth. It cannot act as a native USB keyboard or mouse plugged directly into the phone.
 
 ## Run locally
 
